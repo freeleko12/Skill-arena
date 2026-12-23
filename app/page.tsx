@@ -12,7 +12,7 @@ export default function Home() {
       <div className="flex justify-center gap-3"><Link href="/register" className="btn btn-primary">Register</Link><Link href="/games" className="btn btn-ghost">Play</Link></div>
     </section>
     <h2>Featured games</h2><GameGrid limit={3} />
-    <h2>How it works</h2><ol className="card list-decimal pl-8"><li>Register free.</li><li>Practise the games.</li><li>Enter competitions when they open.</li></ol>
+    <h2>How it works</h2><ol className="card list-decimal list-inside"><li>Register free.</li><li>Practise the games.</li><li>Enter competitions when they open.</li></ol>
     <h2>Competitions and leaderboards</h2><p className="card">No competitions are running yet. Rankings and winners will show only real, verified results.</p>
     <h2>Questions</h2>{faq.map(([q,a]) => <details key={q} className="card mb-2"><summary className="font-bold">{q}</summary><p className="text-silver mt-2">{a}</p></details>)}
   </>;
